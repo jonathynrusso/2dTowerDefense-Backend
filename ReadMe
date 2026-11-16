@@ -1,0 +1,10 @@
+# Zombie TD – Back End
+Firebase back end for the Zombie Tower Defense game (Firebase project: 2dTower).
+
+## Authentication
+- Firebase Authentication with Email/Password and Google sign-in enabled
+- The iOS client handles sign-in and keeps the session across app restarts
+
+## Related repos
+- Front end: https://github.com/adamycoding/zombietowerdf
+- Schema and assets: https://github.com/jonathynrusso/2dGame-Shema-asset
