@@ -1,8 +1,9 @@
-// Starter rules (not deployed yet): each signed-in user can read and write only their own profile.
+// Reference rules for the cloud save data (check the Firebase console for what is actually deployed).
+// Each signed-in user can read and write only their own saves.
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
-    match /players/{uid} {
+    match /playerSaves/{uid}/{document=**} {
       allow read, write: if request.auth != null && request.auth.uid == uid;
     }
   }
